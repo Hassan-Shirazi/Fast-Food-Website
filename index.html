@@ -1,0 +1,205 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CraveBite</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700;900&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- GSAP CDN -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+    
+    <!-- ==========================================================================
+       Page Content
+       ========================================================================== -->
+    
+    <header class="header">
+        <a href="#" class="logo">CraveBite</a>
+        <nav class="nav">
+            <a href="#hero">Home</a>
+            <a href="#menu">Menu</a>
+            <a href="#deals">Deals</a>
+            <a href="#about">About</a>
+            <a href="#contact">Order</a>
+        </nav>
+    </header>
+
+    <main>
+        <!-- ====== 1. Hero Section ====== -->
+        <section id="hero">
+            <div class="hero-content">
+                <h1 class="hero-title">Unleash Your <span class="highlight">Cravings</span></h1>
+                <p class="hero-subtitle">The most delicious fast food, delivered at the speed of light.</p>
+                <a href="#contact" class="cta-button">Order Now</a>
+            </div>
+
+            <!-- 3D Animated Food Elements -->
+            <img src="https://www.freepnglogos.com/uploads/burger-png/burger-png-png-images-yellow-images-12.png" alt="Burger" class="hero-food" id="hero-burger">
+            <img src="https://pngimg.com/uploads/pizza/pizza_PNG44077.png" alt="Pizza" class="hero-food" id="hero-pizza">
+            <img src="https://hinzcooking.com/wp-content/uploads/2023/03/chicken-boti-kabab-1.jpg" alt="Fries" class="hero-food" id="hero-fries">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTscgKXl875DnCSg0jkkStTo5TAJfV0FNYP9Q&s" alt="Soda" class="hero-food" id="hero-soda">
+        </section>
+
+        <!-- ====== 2. Menu Section ====== -->
+        <section id="menu">
+            <h2 class="section-title">Our <span>Menu</span></h2>
+            <div class="menu-grid">
+                <div class="menu-card">
+                    <img src="https://www.freepnglogos.com/uploads/burger-png/burger-png-png-images-yellow-images-12.png" alt="Classic Burger">
+                    <h3>Classic Beef</h3>
+                    <p class="price">$8.99</p>
+                </div>
+                <div class="menu-card">
+                    <img src="https://pngimg.com/uploads/pizza/pizza_PNG44077.png" alt="Pepperoni Pizza">
+                    <h3>Pepperoni Pizza</h3>
+                    <p class="price">$12.50</p>
+                </div>
+                <div class="menu-card">
+                    <img src="https://www.bhg.com/thmb/jJlVmSFUgnDFLoHrezFuEtsmDpc=/4000x0/filters:no_upscale():strip_icc()/bhg-Wishbone-Kitchen-Chicken-Cutlet-Club-9-4sgbpDazW9OtPXwy-dbT-e3c48e135c514049b8a570000e8ce17e.jpg" alt="Golden Fries">
+                    <h3>Club Sandwich</h3>
+                    <p class="price">$3.49</p>
+                </div>
+                 <div class="menu-card">
+                    <img src="https://hinzcooking.com/wp-content/uploads/2023/03/chicken-boti-kabab-1.jpg" alt="Chicken Wrap">
+                    <h3>Crispy Chicken Wrap</h3>
+                    <p class="price">$7.99</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- ====== 3. Special Deals Section ====== -->
+        <section id="deals">
+            <h2 class="section-title">Special <span>Combo Deals</span></h2>
+            <div class="deals-grid">
+                <!-- Deal 1 -->
+                <div class="deal-card-container">
+                    <div class="deal-card">
+                        <div class="deal-card-face deal-card-front">
+                             <h3>The Burger Blitz</h3>
+                             <p>Click to reveal the deal!</p>
+                             <img src="https://www.freepnglogos.com/uploads/burger-png/burger-png-png-images-yellow-images-12.png" alt="Burger Deal">
+                        </div>
+                        <div class="deal-card-face deal-card-back">
+                            <h3>Burger + Fries + Soda</h3>
+                            <p>The ultimate combo for the ultimate hunger.</p>
+                            <div class="price">$11.99</div>
+                        </div>
+                    </div>
+                </div>
+                 <!-- Deal 2 -->
+                <div class="deal-card-container">
+                    <div class="deal-card">
+                        <div class="deal-card-face deal-card-front">
+                            <h3>Pizza Power-Up</h3>
+                             <p>Click to reveal the deal!</p>
+                             <img src="https://pngimg.com/uploads/pizza/pizza_PNG44077.png" alt="Pizza Deal">
+                        </div>
+                        <div class="deal-card-face deal-card-back">
+                            <h3>Large Pizza + Wings</h3>
+                            <p>Perfect for sharing... or not. We don't judge.</p>
+                            <div class="price">$19.99</div>
+                        </div>
+                    </div>
+                </div>
+                 <!-- Deal 3 -->
+                <div class="deal-card-container">
+                    <div class="deal-card">
+                        <div class="deal-card-face deal-card-front">
+                             <h3>Family Feast</h3>
+                             <p>Click to reveal the deal!</p>
+                             <img src="https://pngimg.com/uploads/fried_chicken/fried_chicken_PNG14101.png" alt="Family Deal">
+                        </div>
+                        <div class="deal-card-face deal-card-back">
+                            <h3>2 Pizzas + 2 Burgers</h3>
+                            <p>Enough to feed the whole hungry crew!</p>
+                            <div class="price">$29.99</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ====== 4. About Us Section ====== -->
+        <section id="about">
+            <h2 class="section-title">Our <span>Story</span></h2>
+            <div class="about-content">
+                <div class="about-image">
+                    <img src="https://images.pexels.com/photos/327158/pexels-photo-327158.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1" alt="Our Restaurant">
+                </div>
+                <div class="about-text">
+                    <p>
+                        It all started with a simple idea: to create fast food that wasn't just fast, but also fantastic. We source the freshest ingredients, craft every meal with passion, and believe that every bite should be a moment of pure joy. At CraveBite, we're not just serving food; we're serving happiness, one delicious order at a time.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- ====== 5. Testimonials Section ====== -->
+        <section id="testimonials">
+            <h2 class="section-title">What <span>They Say</span></h2>
+            <div class="testimonials-grid">
+                <div class="testimonial-card">
+                    <p>"The best burger I've had in years! The 3D animation on the website is what got me here, and the food kept me coming back."</p>
+                    <div class="testimonial-author">
+                        <img src="https://images.pexels.com/photos/774909/pexels-photo-774909.jpeg?auto=compress&cs=tinysrgb&w=160&h=150&dpr=1" alt="Customer">
+                        <h4>Sarah L.</h4>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <p>"I ordered the Pizza Power-Up deal, and it was incredible value. The website is so fun to use, and the delivery was super fast!"</p>
+                    <div class="testimonial-author">
+                        <img src="https://images.pexels.com/photos/1043474/pexels-photo-1043474.jpeg?auto=compress&cs=tinysrgb&w=160&h=150&dpr=1" alt="Customer">
+                        <h4>Mike R.</h4>
+                    </div>
+                </div>
+                 <div class="testimonial-card">
+                    <p>"Finally, a fast-food place that cares about quality. You can taste the difference. Plus, the flipping cards on the site are genius!"</p>
+                    <div class="testimonial-author">
+                        <img src="https://images.pexels.com/photos/1239291/pexels-photo-1239291.jpeg?auto=compress&cs=tinysrgb&w=160&h=150&dpr=1" alt="Customer">
+                        <h4>Jessica P.</h4>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ====== 6. Contact & Order Section ====== -->
+        <section id="contact">
+            <h2 class="section-title">Order <span>Now</span></h2>
+            <form action="#" class="contact-form">
+                <div class="form-group">
+                    <input type="text" id="name" class="form-input" placeholder=" " required>
+                    <label for="name" class="form-label">Your Name</label>
+                </div>
+                <div class="form-group">
+                    <input type="email" id="email" class="form-input" placeholder=" " required>
+                    <label for="email" class="form-label">Your Email</label>
+                </div>
+                 <div class="form-group">
+                    <textarea id="order" class="form-input" rows="5" placeholder=" " required></textarea>
+                    <label for="order" class="form-label">Your Order (e.g., 1x Burger Blitz)</label>
+                </div>
+                <button type="submit" class="form-button">Place Order</button>
+            </form>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <p>&copy; 2024 CraveBite. All Rights Reserved. Animated with ♥ and GSAP.</p>
+    </footer>
+
+    <script src="script.js">
+   
+    </script>
+
+</body>
+</html>
